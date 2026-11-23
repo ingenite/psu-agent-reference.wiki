@@ -20,13 +20,11 @@ before it happens.
 - **A save replaces the whole configuration.** The API is not a partial update,
   and omitted fields may be reset. Read the existing configuration, change only
   what you need, then save it all back.
-- **Saving is not activating.** A saved configuration does nothing until it is
-  assigned and applied, and applying replaces repository files on the server.
 - **Responses can contain secrets.** Don't log or paste raw output.
 - **SSH has extra steps.** You also need to register the public key with GitHub
   as a read-only deploy key, and set up the external Git client for the PSU
   service account. Part of this path is unverified; see the errata.
 
-For a first setup, a public repository over HTTPS with pull-only (`OneWay`) sync
+For a non-prod setup, a public repository over HTTPS with pull-only (`OneWay`) sync
 is the simplest path, and it is the one this project's test instance uses. The
 root README lists the steps.

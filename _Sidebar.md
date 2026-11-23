@@ -1,5 +1,6 @@
 **[[Home]]**
 
+- [[Public Demo]]
 - [[Example Prompts]]
 - [[Device Assignment Reports]]
 - [[Synthetic Data]]

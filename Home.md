@@ -7,7 +7,7 @@ blog snippets.
 
 You don't have to read the code yourself. Point your agent at the repository and
 ask it to explain or adapt something. These pages explain what is there and why it
-was built that way.
+was built that way. To look around first, open the [[Public Demo]].
 
 > **Do not synchronize this repository into a production PSU deployment.** Use a
 > separate test instance, or extract and review individual resources.
@@ -23,6 +23,7 @@ was built that way.
 | [[Design Principles Example]] | Four software-design ideas in one small report |
 | [[PSU Git Setup]] | Managing PSU's Git settings and SSH keys through its API |
 | [[Benchmark Results]] | Which PSU and database choices actually change performance |
+| [[Public Demo]] | Try the apps online, and how that server is put together |
 
 ## Where the details live
 
