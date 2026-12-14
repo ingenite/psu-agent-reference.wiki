@@ -6,7 +6,7 @@ you can judge what it shows and copy the parts that suit you.
 
 ## What you can and can't reach
 
-The home page links to the three example apps and back to this project. Everything
+The home page links to the four example apps and back to this project. Everything
 else, including the admin console, the login page and the Management API, is
 unreachable from the internet. Unknown addresses send you back to the home page.
 All data is synthetic. The project's

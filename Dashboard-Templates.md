@@ -23,6 +23,8 @@ Each Material page has a link that opens its Simple counterpart in another tab.
 
 The layouts follow two well-known ideas: group related things together, and reveal
 detail progressively. They are design examples, not results from user research.
+To see why a page uses one component rather than another, read the
+[[Component Guide]].
 
 ## Why there's no custom CSS or JavaScript
 

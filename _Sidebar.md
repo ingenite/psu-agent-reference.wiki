@@ -5,6 +5,7 @@
 - [[Device Assignment Reports]]
 - [[Synthetic Data]]
 - [[Dashboard Templates]]
+- [[Component Guide]]
 - [[Design Principles Example]]
 - [[PSU Git Setup]]
 - [[Benchmark Results]]
