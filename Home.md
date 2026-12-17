@@ -18,6 +18,7 @@ was built that way. To look around first, open the [[Public Demo]].
 | --- | --- |
 | [[Example Prompts]] | Copy-paste requests to give your agent |
 | [[Device Assignment Reports]] | A realistic Intune, Entra and CMDB investigation app |
+| [[User Lookup]] | One Service Desk view of a person's account, devices, assets and tickets |
 | [[Synthetic Data]] | Why all data is fake, and how to change it |
 | [[Dashboard Templates]] | Twelve page layouts to start your own apps from |
 | [[Component Guide]] | Which native component to pick, and how a few work together |

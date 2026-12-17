@@ -3,6 +3,7 @@
 - [[Public Demo]]
 - [[Example Prompts]]
 - [[Device Assignment Reports]]
+- [[User Lookup]]
 - [[Synthetic Data]]
 - [[Dashboard Templates]]
 - [[Component Guide]]
